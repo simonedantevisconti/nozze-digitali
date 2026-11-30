@@ -260,10 +260,9 @@
 
 /* HOW */
 
-.digital-invitations-how {
+.digital-invitations-personalization {
   padding: 7rem 0;
-
-  background-color: var(--color-surface);
+  background-color: var(--color-background);
 }
 
 .digital-invitations-steps {
@@ -324,8 +323,7 @@
 
 .digital-invitations-code-section {
   padding: 7rem 0;
-
-  background-color: rgba(189, 127, 130, 0.11);
+  background-color: var(--color-surface);
 }
 
 .digital-invitations-code-heading {
@@ -662,7 +660,6 @@
 
   line-height: 1.65;
 }
-
 
 /* EXAMPLES CAROUSEL */
 

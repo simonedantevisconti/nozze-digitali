@@ -2,8 +2,7 @@
 
 .contact-cta {
   padding: 7rem 0;
-
-  background-color: var(--color-background);
+  background-color: var(--color-cta);
 }
 
 .contact-cta-box {
@@ -19,7 +18,7 @@
   border: 1px solid var(--color-border);
   border-radius: 30px;
 
-  background-color: rgba(189, 127, 130, 0.1);
+  background-color: var(--color-surface);
 
   text-align: center;
 }

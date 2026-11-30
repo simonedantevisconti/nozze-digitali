@@ -495,3 +495,27 @@
     padding: 2rem 1.5rem;
   }
 }
+
+/* BASE PACKAGE HERO */
+
+.prices-base {
+  background-color: var(--color-background);
+}
+
+.prices-base .prices-heading h1 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  line-height: 1.12;
+}
+
+.prices-base-card {
+  background-color: var(--color-surface);
+}
+
+.prices-extras {
+  background-color: var(--color-surface);
+}
+
+.prices-extra-card {
+  background-color: var(--color-background);
+}

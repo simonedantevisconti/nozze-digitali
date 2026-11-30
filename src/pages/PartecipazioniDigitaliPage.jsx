@@ -71,13 +71,16 @@ const PartecipazioniDigitaliPage = () => {
                   PARTECIPAZIONI DIGITALI
                 </p>
 
-                <h1>Il vostro invito, semplice da condividere e da gestire</h1>
+                <h1>
+                  Un invito personalizzato, una conferma sempre tracciabile
+                </h1>
 
                 <p className="digital-invitations-intro">
-                  Creiamo una partecipazione coordinata allo stile del vostro
-                  matrimonio. Ogni invito avrà un codice personale che permette
-                  agli invitati di confermare la propria presenza direttamente
-                  dal vostro sito.
+                  Realizziamo le vostre partecipazioni digitali seguendo lo
+                  stile del matrimonio. Ogni invito contiene un codice univoco e
+                  il link al vostro sito, attraverso il quale gli invitati
+                  possono comunicare la propria presenza. Tutte le risposte
+                  vengono raccolte automaticamente nella vostra area riservata.
                 </p>
 
                 <div className="digital-invitations-hero-actions">

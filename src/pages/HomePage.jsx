@@ -18,20 +18,23 @@ const HomePage = () => {
               <div className="home-hero-content">
                 <p className="home-eyebrow">NOZZE DIGITALI</p>
 
-                <h1>Le vostre partecipazioni, finalmente digitali.</h1>
+                <h1>
+                  Il vostro matrimonio, tutti gli invitati sotto controllo.
+                </h1>
 
                 <p className="home-hero-text">
-                  Partecipazioni personalizzate e un sito dedicato al vostro
-                  matrimonio, per condividere le informazioni importanti e
-                  raccogliere le conferme degli invitati in modo semplice.
+                  Un sito web personalizzato per il vostro matrimonio, completo
+                  di partecipazioni digitali e un'area riservata per gestire le
+                  conferme, monitorare gli invitati e organizzare il vostro
+                  grande giorno.
                 </p>
 
                 <div className="home-hero-actions">
                   <Link
-                    to="/partecipazioni-digitali"
+                    to="/sito-matrimonio"
                     className="btn btn-primary-custom"
                   >
-                    Scopri le partecipazioni
+                    Scopri il vostro sito
                   </Link>
 
                   <a
@@ -109,8 +112,9 @@ const HomePage = () => {
               <h2>Scoprite Nozze Digitali in pochi minuti</h2>
 
               <p>
-                Nel video trovate una panoramica semplice del servizio, dalle
-                partecipazioni digitali al sito del matrimonio.
+                Scoprite come funziona Nozze Digitali: dalla creazione delle
+                partecipazioni alla raccolta delle conferme, fino alla gestione
+                degli invitati attraverso la vostra area riservata.
               </p>
             </div>
           </Reveal>

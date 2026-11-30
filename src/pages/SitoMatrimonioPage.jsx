@@ -4,9 +4,6 @@ import Reveal from "../components/Reveal";
 import "../styles/sito-matrimonio.css";
 
 const SitoMatrimonioPage = () => {
-  const whatsappLink =
-    "https://wa.me/393451287102?text=Ciao%2C%20vorrei%20ricevere%20informazioni%20sul%20sito%20per%20il%20mio%20matrimonio.";
-
   const extras = [
     [
       "Aggiornamenti",
@@ -46,45 +43,13 @@ const SitoMatrimonioPage = () => {
               <div className="wedding-site-hero-content">
                 <p className="wedding-site-eyebrow">SITO MATRIMONIO</p>
 
-                <h1>Tutto il vostro matrimonio in un unico spazio digitale</h1>
+                <h1>Il vostro matrimonio in un unico spazio digitale</h1>
 
                 <p className="wedding-site-intro">
-                  Creiamo un sito personalizzato dove gli invitati trovano le
-                  informazioni importanti e possono accedere alle funzioni che
-                  avete scelto per il vostro matrimonio.
-                </p>
-
-                <div className="wedding-site-hero-actions">
-                  <a href="#il-vostro-sito" className="btn btn-primary-custom">
-                    Scopri il sito
-                  </a>
-
-                  <a
-                    href={whatsappLink}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn-outline-custom"
-                  >
-                    Richiedi informazioni
-                  </a>
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-
-        <section id="il-vostro-sito" className="wedding-site-information">
-          <div className="container">
-            <Reveal>
-              <div className="wedding-site-heading">
-                <p className="wedding-site-eyebrow">IL VOSTRO SITO</p>
-
-                <h2>Le informazioni del matrimonio in un unico posto</h2>
-
-                <p>
-                  Oltre alla conferma di partecipazione, gli invitati trovano
-                  una homepage personalizzata con tutto ciò che serve per
-                  raggiungervi e vivere il vostro grande giorno.
+                  Un sito web realizzato su misura per voi, dove gli invitati
+                  possono trovare tutte le informazioni del matrimonio e
+                  confermare la propria presenza, mentre voi gestite tutte le
+                  risposte dalla vostra area riservata.
                 </p>
               </div>
             </Reveal>
@@ -106,6 +71,14 @@ const SitoMatrimonioPage = () => {
                 [
                   "Stile personalizzato",
                   "Foto, colori, testi e font scelti insieme a voi.",
+                ],
+                [
+                  "Conferme online",
+                  "Gli invitati comunicano la propria presenza attraverso il codice personale.",
+                ],
+                [
+                  "Gestionale degli sposi",
+                  "Monitorate presenti, assenti e invitati in attesa di risposta, con il conteggio di adulti, ragazzi e bambini.",
                 ],
               ].map(([title, text], index) => (
                 <Reveal key={title} delay={index * 70}>

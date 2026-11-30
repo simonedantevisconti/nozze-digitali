@@ -596,3 +596,37 @@
     transition: none;
   }
 }
+
+/* HERO INFORMATION */
+
+.wedding-site-hero .wedding-site-information-grid {
+  position: relative;
+  z-index: 1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 3rem;
+}
+
+.wedding-site-hero .wedding-site-information-grid article {
+  height: 100%;
+  background-color: var(--color-surface);
+}
+
+.wedding-site-extras {
+  background-color: var(--color-surface);
+}
+
+.wedding-site-extra-card {
+  background-color: var(--color-background);
+}
+
+@media (max-width: 991.98px) {
+  .wedding-site-hero .wedding-site-information-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .wedding-site-hero .wedding-site-information-grid {
+    grid-template-columns: 1fr;
+  }
+}

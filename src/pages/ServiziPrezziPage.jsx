@@ -4,15 +4,16 @@ import Reveal from "../components/Reveal";
 import "../styles/servizi-prezzi.css";
 
 const ServiziPrezziPage = () => {
-
   const baseServices = [
+    "Sito web personalizzato del matrimonio",
+    "Gestionale con area riservata agli sposi",
+    "Monitoraggio delle conferme di partecipazione",
+    "Lista invitati sempre aggiornata",
+    "Conteggio di adulti, ragazzi e bambini",
     "Partecipazioni digitali personalizzate",
     "Codice univoco per ogni partecipazione",
     "Conferma o rifiuto della partecipazione online",
-    "Sito personalizzato del matrimonio",
     "Data, ora, location e Google Maps",
-    "Area riservata per gli sposi",
-    "Lista invitati sempre aggiornata",
     "Esportazione della lista in PDF",
     "Dominio personalizzato",
     "Personalizzazione di foto, colori, testi e font",
@@ -111,7 +112,14 @@ const ServiziPrezziPage = () => {
             <Reveal>
               <div className="prices-heading">
                 <p className="prices-eyebrow">PACCHETTO BASE</p>
-                <h2>Partecipazioni e sito matrimonio</h2>
+
+                <h1>Tutto il vostro matrimonio, un unico prezzo</h1>
+
+                <p>
+                  Il vostro sito web personalizzato, le partecipazioni digitali
+                  e il gestionale degli invitati. Tutto incluso in un unico
+                  pacchetto.
+                </p>
               </div>
             </Reveal>
 
@@ -120,8 +128,9 @@ const ServiziPrezziPage = () => {
                 <div className="prices-base-top">
                   <div>
                     <span>Pacchetto base</span>
-                    <p>Tutto il necessario per partire</p>
+                    <p>Sito matrimonio e gestione invitati</p>
                   </div>
+
                   <strong>300 €</strong>
                 </div>
 
