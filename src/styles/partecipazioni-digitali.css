@@ -113,149 +113,21 @@
   gap: 1rem;
 }
 
-.digital-invitations-hero-price {
-  margin-top: 1.4rem;
-  margin-bottom: 0;
-
-  color: var(--color-text-light);
-
-  font-size: 0.95rem;
-}
-
-.digital-invitations-hero-price strong {
-  color: var(--color-primary);
-
-  font-size: 1.1rem;
-}
-
 /* PARTICIPATION PREVIEW */
 
 .digital-invitations-preview {
-  position: relative;
-
-  min-height: 520px;
-
   display: flex;
   align-items: center;
   justify-content: center;
+  min-width: 0;
 }
 
-.digital-invitations-paper {
-  position: relative;
-  z-index: 2;
-
-  width: min(100%, 360px);
-
-  padding: 4rem 2.5rem;
-
-  border: 1px solid var(--color-border);
-  border-radius: 4px;
-
-  background-color: var(--color-surface);
-
-  box-shadow: 0 30px 80px rgba(47, 41, 38, 0.13);
-
-  text-align: center;
-}
-
-.digital-invitations-paper > p:first-child {
-  margin-bottom: 1.5rem;
-
-  color: var(--color-primary);
-
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-}
-
-.digital-invitations-paper h2 {
-  margin-bottom: 1rem;
-
-  font-size: 2.1rem;
-}
-
-.digital-invitations-paper > span {
-  color: var(--color-text-light);
-
-  font-size: 0.95rem;
-}
-
-.digital-invitations-paper-line {
-  width: 55px;
-  height: 1px;
-
-  margin: 1.5rem auto;
-
-  background-color: var(--color-primary);
-}
-
-.digital-invitations-code {
-  margin: 2rem 0 1.25rem;
-  padding: 1rem;
-
-  border: 1px dashed var(--color-primary);
-  border-radius: 12px;
-}
-
-.digital-invitations-code small,
-.digital-invitations-code strong {
+.digital-invitations-hero-image {
   display: block;
-}
-
-.digital-invitations-code small {
-  margin-bottom: 0.35rem;
-
-  color: var(--color-text-light);
-
-  font-size: 0.62rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-}
-
-.digital-invitations-code strong {
-  color: var(--color-text);
-
-  font-size: 1.35rem;
-  letter-spacing: 0.08em;
-}
-
-.digital-invitations-paper-note {
-  margin: 0;
-
-  color: var(--color-text-light);
-
-  font-size: 0.8rem;
-  line-height: 1.55;
-}
-
-.digital-invitations-floating-card {
-  position: absolute;
-  z-index: 3;
-
-  right: 0;
-  bottom: 70px;
-
-  padding: 0.8rem 1rem;
-
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-
-  background-color: var(--color-surface);
-
-  box-shadow: 0 12px 35px rgba(47, 41, 38, 0.1);
-
-  color: var(--color-text);
-
-  font-size: 0.82rem;
-  font-weight: 700;
-}
-
-.digital-invitations-floating-card span {
-  color: var(--color-primary);
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  border-radius: 24px;
 }
 
 /* HOW */
@@ -1121,10 +993,6 @@
     justify-content: center;
   }
 
-  .digital-invitations-preview {
-    min-height: 480px;
-  }
-
   .digital-invitations-code-content {
     text-align: center;
   }
@@ -1194,25 +1062,9 @@
 /* SMALL MOBILE */
 
 @media (max-width: 575.98px) {
-  .digital-invitations-preview {
-    min-height: 430px;
-  }
-
-  .digital-invitations-paper {
-    width: 285px;
-
-    padding: 3rem 1.5rem;
-  }
-
-  .digital-invitations-paper h2 {
-    font-size: 1.7rem;
-  }
-
-  .digital-invitations-floating-card {
-    right: 0;
-    bottom: 40px;
-
-    font-size: 0.75rem;
+  .digital-invitations-hero-image {
+    max-width: 340px;
+    border-radius: 18px;
   }
 
   .digital-invitations-code-mockup {

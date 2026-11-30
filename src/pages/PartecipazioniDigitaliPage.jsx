@@ -100,22 +100,12 @@ const PartecipazioniDigitaliPage = () => {
               </div>
 
               <div className="digital-invitations-preview">
-                <div className="digital-invitations-paper">
-                  <p>SIAMO FELICI DI INVITARVI</p>
-                  <h2>Sposa &amp; Sposo</h2>
-                  <div className="digital-invitations-paper-line"></div>
-                  <span>Il nostro matrimonio</span>
-
-                  <div className="digital-invitations-code">
-                    <small>CODICE PERSONALE</small>
-                    <strong>ND2407</strong>
-                  </div>
-
-                  <p className="digital-invitations-paper-note">
-                    Utilizza il codice sul nostro sito per confermare la tua
-                    partecipazione.
-                  </p>
-                </div>
+                <img
+                  src="/conferma.png"
+                  alt="Dettaglio della partecipazione digitale con link al sito e codice univoco per confermare la presenza"
+                  className="digital-invitations-hero-image"
+                  fetchPriority="high"
+                />
               </div>
             </div>
           </div>
