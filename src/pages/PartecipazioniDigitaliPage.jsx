@@ -75,9 +75,9 @@ const PartecipazioniDigitaliPage = () => {
 
                 <p className="digital-invitations-intro">
                   Creiamo una partecipazione coordinata allo stile del vostro
-                  matrimonio. Ogni invito può avere un codice personale che
-                  permette agli invitati di confermare la propria presenza
-                  direttamente dal vostro sito.
+                  matrimonio. Ogni invito avrà un codice personale che permette
+                  agli invitati di confermare la propria presenza direttamente
+                  dal vostro sito.
                 </p>
 
                 <div className="digital-invitations-hero-actions">
@@ -125,7 +125,8 @@ const PartecipazioniDigitaliPage = () => {
                 <p className="digital-invitations-eyebrow">COME FUNZIONA</p>
                 <h2>Dalla partecipazione alla conferma</h2>
                 <p>
-                  Un processo semplice per voi e immediato per i vostri invitati.
+                  Un processo semplice per voi e immediato per i vostri
+                  invitati.
                 </p>
               </div>
             </Reveal>
@@ -240,14 +241,17 @@ const PartecipazioniDigitaliPage = () => {
           <div className="container">
             <Reveal>
               <div className="digital-invitations-heading digital-invitations-code-heading">
-                <p className="digital-invitations-eyebrow">CODICE PERSONALE</p>
+                <p className="digital-invitations-eyebrow">
+                  INSERIMENTO CODICE
+                </p>
 
                 <h2>Un codice univoco collega ogni invito alla sua risposta</h2>
 
                 <p>
                   Ogni partecipazione viene associata a un codice personale.
                   L&apos;invitato lo utilizza sul sito e la risposta viene
-                  registrata automaticamente nell&apos;area riservata agli sposi.
+                  registrata automaticamente nell&apos;area riservata agli
+                  sposi.
                 </p>
               </div>
             </Reveal>
@@ -268,9 +272,10 @@ const PartecipazioniDigitaliPage = () => {
 
                     <p>
                       Nella partecipazione ogni invitato trova il proprio codice
-                      univoco. Basta inserirlo nella sezione dedicata del sito
-                      per accedere alla conferma e comunicare se parteciperà al
-                      matrimonio.
+                      univoco e il link al sito web. Basta cliccare sul link che
+                      li porterà direttamente nella sezione dedicata del sito
+                      per accedere alla conferma e comunicare la partecipazione
+                      al matrimonio.
                     </p>
                   </div>
 
