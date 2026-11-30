@@ -260,9 +260,9 @@
 
 /* HOW */
 
-.digital-invitations-personalization {
+.digital-invitations-how {
   padding: 7rem 0;
-  background-color: var(--color-background);
+  background-color: var(--color-surface);
 }
 
 .digital-invitations-steps {
@@ -615,8 +615,7 @@
 
 .digital-invitations-personalization {
   padding: 7rem 0;
-
-  background-color: var(--color-surface);
+  background-color: var(--color-background);
 }
 
 .digital-invitations-personalization-grid {

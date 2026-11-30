@@ -92,21 +92,6 @@ const ServiziPrezziPage = () => {
       />
 
       <main className="prices-page">
-        <section className="prices-hero">
-          <div className="container">
-            <Reveal>
-              <div className="prices-hero-content">
-                <p className="prices-eyebrow">PREZZI</p>
-                <h1>Un prezzo chiaro, con extra solo se vi servono</h1>
-                <p className="prices-intro">
-                  Partite dal pacchetto base e aggiungete soltanto le funzioni
-                  che volete utilizzare.
-                </p>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-
         <section className="prices-base">
           <div className="container">
             <Reveal>

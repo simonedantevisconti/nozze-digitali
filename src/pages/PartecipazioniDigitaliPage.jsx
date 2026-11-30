@@ -302,14 +302,14 @@ const PartecipazioniDigitaliPage = () => {
                       PER GLI SPOSI
                     </p>
 
-                    <h3>Le conferme arrivano nell&apos;area riservata</h3>
+                    <h3>Tutti gli invitati sotto controllo</h3>
 
                     <p>
-                      La risposta viene associata automaticamente alla
-                      partecipazione corretta. Dalla sezione admin gli sposi
-                      possono controllare in qualsiasi momento chi ha
+                      Dalla vostra area riservata potete controllare chi ha
                       confermato, chi non parteciperà e chi deve ancora
-                      rispondere.
+                      rispondere. Il gestionale vi permette inoltre di conoscere
+                      il numero complessivo dei partecipanti, suddivisi tra
+                      adulti, ragazzi e bambini.
                     </p>
                   </div>
 
