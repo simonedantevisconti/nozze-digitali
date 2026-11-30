@@ -121,7 +121,11 @@ const HomePage = () => {
                     <button
                       type="button"
                       className="hero-mockup-toggle"
-                      aria-label={paused ? "Avvia carosello" : "Metti in pausa il carosello"}
+                      aria-label={
+                        paused
+                          ? "Avvia carosello"
+                          : "Metti in pausa il carosello"
+                      }
                       onClick={() => setPaused((current) => !current)}
                     >
                       <span aria-hidden="true">{paused ? "▶" : "Ⅱ"}</span>
@@ -155,7 +159,7 @@ const HomePage = () => {
               <div className="ratio ratio-16x9">
                 {videoLoaded ? (
                   <iframe
-                    src="https://www.youtube-nocookie.com/embed/xpvonnf1ALY?autoplay=1"
+                    src="https://www.youtube-nocookie.com/embed/SWaUy-rSfJc?autoplay=1"
                     title="Scopri Nozze Digitali"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     allowFullScreen
