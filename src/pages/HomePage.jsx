@@ -51,52 +51,12 @@ const HomePage = () => {
 
             <div className="col-lg-6">
               <div className="hero-visual">
-                <div className="hero-card hero-card-confirm">
-                  <span>✓</span>
-                  Confermato
-                </div>
-
-                <div className="hero-card hero-card-tables">
-                  <span>#</span>
-                  Codice personale
-                </div>
-
-                <div className="hero-device">
-                  <div className="hero-device-top">
-                    <span></span>
-                  </div>
-
-                  <div className="hero-device-content">
-                    <p className="hero-device-eyebrow">
-                      PARTECIPAZIONE DIGITALE
-                    </p>
-
-                    <h2>Marta &amp; Simone</h2>
-                    <p>12 settembre 2027 · ore 15:30</p>
-
-                    <div className="hero-device-line"></div>
-
-                    <div className="hero-device-code">
-                      <small>IL TUO CODICE</small>
-                      <strong>MS2407</strong>
-                    </div>
-
-                    <div className="hero-device-actions">
-                      <span>Conferma partecipazione</span>
-                      <span>Informazioni sul matrimonio</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="hero-card hero-card-food">
-                  <span>87</span>
-                  Partecipanti
-                </div>
-
-                <div className="hero-card hero-card-photos">
-                  <span>WEB</span>
-                  Sito personalizzato
-                </div>
+                <img
+                  src="/mockup.png"
+                  alt="Partecipazione digitale di matrimonio visualizzata su iPhone"
+                  className="hero-mockup"
+                  fetchPriority="high"
+                />
               </div>
             </div>
           </div>

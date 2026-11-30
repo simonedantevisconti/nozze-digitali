@@ -118,10 +118,6 @@
 /* HERO VISUAL */
 
 .hero-visual {
-  position: relative;
-
-  min-height: 560px;
-
   display: flex;
   align-items: center;
   justify-content: center;
@@ -132,186 +128,12 @@
   animation: heroVisualIn 0.9s ease 0.15s forwards;
 }
 
-.hero-device {
-  position: relative;
-  z-index: 2;
-
-  width: min(100%, 340px);
-  min-height: 500px;
-
-  overflow: hidden;
-
-  border: 8px solid var(--color-surface);
-  border-radius: 34px;
-
-  background-color: var(--color-background);
-
-  box-shadow: 0 30px 80px rgba(47, 41, 38, 0.14);
-}
-
-.hero-device-top {
-  height: 38px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-device-top span {
-  width: 72px;
-  height: 7px;
-
-  border-radius: 999px;
-
-  background-color: var(--color-secondary);
-}
-
-.hero-device-content {
-  padding: 4rem 2rem 2rem;
-
-  text-align: center;
-}
-
-.hero-device-eyebrow {
-  margin-bottom: 1rem;
-
-  color: var(--color-primary);
-
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-}
-
-.hero-device-content h2 {
-  margin-bottom: 0.75rem;
-
-  color: var(--color-text);
-
-  font-size: 2rem;
-}
-
-.hero-device-content > p:not(.hero-device-eyebrow) {
-  color: var(--color-text-light);
-}
-
-.hero-device-line {
-  width: 60px;
-  height: 1px;
-
-  margin: 1.8rem auto;
-
-  background-color: var(--color-primary);
-}
-
-.hero-device-code {
-  margin-bottom: 1rem;
-
-  padding: 1rem;
-
-  border: 1px dashed var(--color-primary);
-  border-radius: 14px;
-
-  background-color: var(--color-surface);
-}
-
-.hero-device-code small,
-.hero-device-code strong {
+.hero-mockup {
   display: block;
-}
-
-.hero-device-code small {
-  margin-bottom: 0.35rem;
-
-  color: var(--color-text-light);
-
-  font-size: 0.65rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-}
-
-.hero-device-code strong {
-  color: var(--color-text);
-
-  font-size: 1.35rem;
-  letter-spacing: 0.08em;
-}
-
-.hero-device-actions {
-  display: grid;
-  gap: 0.8rem;
-}
-
-.hero-device-actions span {
-  padding: 0.8rem;
-
-  border: 1px solid var(--color-border);
-  border-radius: 12px;
-
-  background-color: var(--color-surface);
-  color: var(--color-text);
-
-  font-size: 0.85rem;
-  font-weight: 700;
-}
-
-/* HERO FLOATING CARDS */
-
-.hero-card {
-  position: absolute;
-  z-index: 3;
-
-  padding: 0.8rem 1rem;
-
-  display: flex;
-  align-items: center;
-  gap: 0.55rem;
-
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-
-  background-color: var(--color-surface);
-  color: var(--color-text);
-
-  box-shadow: 0 12px 35px rgba(47, 41, 38, 0.09);
-
-  font-size: 0.85rem;
-  font-weight: 700;
-
-  animation: heroCardFloat 4s ease-in-out infinite;
-}
-
-.hero-card span {
-  color: var(--color-primary);
-
-  font-size: 1rem;
-}
-
-.hero-card-confirm {
-  top: 80px;
-  left: 15px;
-
-  animation-delay: 0s;
-}
-
-.hero-card-tables {
-  top: 165px;
-  right: 0;
-
-  animation-delay: 0.8s;
-}
-
-.hero-card-food {
-  bottom: 120px;
-  left: 0;
-
-  animation-delay: 1.6s;
-}
-
-.hero-card-photos {
-  right: 25px;
-  bottom: 55px;
-
-  animation-delay: 2.4s;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border-radius: 24px;
 }
 
 /* HERO ANIMATIONS */
@@ -337,17 +159,6 @@
   to {
     opacity: 1;
     transform: translateX(0);
-  }
-}
-
-@keyframes heroCardFloat {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-6px);
   }
 }
 
@@ -1116,10 +927,6 @@
     justify-content: center;
   }
 
-  .hero-visual {
-    margin-top: 2rem;
-  }
-
   .home-steps-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1237,39 +1044,9 @@
     font-size: 2.7rem;
   }
 
-  .hero-visual {
-    min-height: 510px;
-  }
-
-  .hero-device {
-    width: 285px;
-    min-height: 450px;
-  }
-
-  .hero-device-content {
-    padding: 3.2rem 1.5rem 1.5rem;
-  }
-
-  .hero-card {
-    padding: 0.65rem 0.8rem;
-
-    font-size: 0.75rem;
-  }
-
-  .hero-card-confirm {
-    left: 0;
-  }
-
-  .hero-card-tables {
-    right: 0;
-  }
-
-  .hero-card-food {
-    left: 0;
-  }
-
-  .hero-card-photos {
-    right: 0;
+  .hero-mockup {
+    max-width: 340px;
+    border-radius: 18px;
   }
 
   .home-steps-grid {
@@ -1293,8 +1070,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .home-hero-content,
-  .hero-visual,
-  .hero-card {
+  .hero-visual {
     opacity: 1;
     transform: none;
 
