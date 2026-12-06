@@ -29,12 +29,11 @@ const Footer = () => {
             <nav aria-label="Pagine principali">
               <Link to="/">Home</Link>
               <Link to="/partecipazioni-digitali">Partecipazioni</Link>
+              <Link to="/galleria">Galleria</Link>
               <Link to="/sito-matrimonio">Sito matrimonio</Link>
               <Link to="/servizi-prezzi">Prezzi</Link>
             </nav>
           </div>
-
-          <Link to="/galleria">Galleria</Link>
 
           <div className="footer-column">
             <h2>Contatti</h2>
