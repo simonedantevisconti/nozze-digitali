@@ -7,6 +7,7 @@ import HomePage from "./pages/HomePage";
 import PartecipazioniDigitaliPage from "./pages/PartecipazioniDigitaliPage";
 import SitoMatrimonioPage from "./pages/SitoMatrimonioPage";
 import ServiziPrezziPage from "./pages/ServiziPrezziPage";
+import GalleriaPage from "./pages/GalleriaPage";
 
 const App = () => {
   return (
@@ -31,6 +32,7 @@ const App = () => {
             path="/gestione-invitati-matrimonio"
             element={<Navigate to="/sito-matrimonio" replace />}
           />
+          <Route path="/galleria" element={<GalleriaPage />} />
         </Route>
       </Routes>
     </>

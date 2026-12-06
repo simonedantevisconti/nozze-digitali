@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+
 import "../styles/footer.css";
 
 const Footer = () => {
@@ -32,6 +33,8 @@ const Footer = () => {
               <Link to="/servizi-prezzi">Prezzi</Link>
             </nav>
           </div>
+
+          <Link to="/galleria">Galleria</Link>
 
           <div className="footer-column">
             <h2>Contatti</h2>

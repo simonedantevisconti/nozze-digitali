@@ -31,6 +31,7 @@ const Header = () => {
           <nav className="header-nav" aria-label="Navigazione principale">
             <Link to="/">Home</Link>
             <Link to="/partecipazioni-digitali">Partecipazioni</Link>
+            <Link to="/galleria">Galleria</Link>
             <Link to="/sito-matrimonio">Sito matrimonio</Link>
             <Link to="/servizi-prezzi">Prezzi</Link>
           </nav>
