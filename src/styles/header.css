@@ -271,3 +271,111 @@
     transition: none;
   }
 }
+
+
+/* MOBILE NAVIGATION */
+
+.header-menu-toggle,
+.header-nav .header-mobile-cta {
+  display: none;
+}
+
+@media (max-width: 767.98px) {
+  .header-inner {
+    gap: 0;
+    justify-content: space-between;
+  }
+
+  .header-menu-toggle {
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 8px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: var(--color-surface);
+    color: var(--color-primary-accessible);
+    cursor: pointer;
+  }
+
+  .header-menu-toggle span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: currentColor;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .header-menu-toggle.is-open span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .header-menu-toggle.is-open span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .header-menu-toggle.is-open span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .header-menu-toggle:focus-visible {
+    outline: 2px solid var(--color-primary-accessible);
+    outline-offset: 3px;
+  }
+
+  .header-inner > .header-cta,
+  .header-nav {
+    display: none;
+  }
+
+  .header-nav.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+    overflow: visible;
+  }
+
+  .header-nav a {
+    padding: 0.85rem 0.5rem;
+    font-size: 1rem;
+  }
+
+  .header-nav a::after {
+    display: none;
+  }
+
+  .header-nav a[aria-current="page"] {
+    color: var(--color-primary-accessible);
+    background-color: var(--color-background);
+    border-radius: 8px;
+  }
+
+  .header-nav .header-mobile-cta {
+    display: block;
+    margin-top: 0.75rem;
+    border-radius: 999px;
+    background-color: var(--color-primary-accessible);
+    color: #fff;
+    text-align: center;
+  }
+
+  .header-nav .header-mobile-cta:hover {
+    color: #fff;
+    background-color: var(--color-primary-dark);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-menu-toggle span {
+    transition: none;
+  }
+}
