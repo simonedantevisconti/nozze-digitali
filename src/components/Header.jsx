@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import "../styles/header.css";
 
 const Header = () => {
@@ -29,11 +29,11 @@ const Header = () => {
           </div>
 
           <nav className="header-nav" aria-label="Navigazione principale">
-            <Link to="/">Home</Link>
-            <Link to="/partecipazioni-digitali">Partecipazioni</Link>
-            <Link to="/galleria">Galleria</Link>
-            <Link to="/sito-matrimonio">Sito matrimonio</Link>
-            <Link to="/servizi-prezzi">Prezzi</Link>
+            <NavLink to="/" end>Home</NavLink>
+            <NavLink to="/sito-matrimonio">Sito Matrimonio</NavLink>
+            <NavLink to="/partecipazioni-digitali">Partecipazioni</NavLink>
+            <NavLink to="/galleria">Galleria</NavLink>
+            <NavLink to="/servizi-prezzi">Prezzi</NavLink>
           </nav>
 
           <a
