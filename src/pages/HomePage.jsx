@@ -11,6 +11,7 @@ const mockups = [
 ];
 
 const HomePage = () => {
+  const [videoLoaded, setVideoLoaded] = useState(false);
   const [activeMockup, setActiveMockup] = useState(0);
   const [paused, setPaused] = useState(false);
   const [hovered, setHovered] = useState(false);
@@ -156,12 +157,26 @@ const HomePage = () => {
           <Reveal delay={150}>
             <div className="home-video-wrapper">
               <div className="ratio ratio-16x9">
-                <div className="home-video-placeholder" style={{ cursor: "default" }}>
-                  <span className="home-video-play" aria-hidden="true">▶</span>
-                  <span className="home-video-placeholder-text">
-                    Video dimostrativo in arrivo
-                  </span>
-                </div>
+                {videoLoaded ? (
+                  <iframe
+                    src="https://www.youtube-nocookie.com/embed/a5CEnh70zQ8?autoplay=1"
+                    title="Nozze Digitali | Il vostro matrimonio, un unico sito web"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  ></iframe>
+                ) : (
+                  <button
+                    type="button"
+                    className="home-video-placeholder"
+                    onClick={() => setVideoLoaded(true)}
+                    aria-label="Riproduci il video di presentazione di Nozze Digitali"
+                  >
+                    <span className="home-video-play" aria-hidden="true">▶</span>
+                    <span className="home-video-placeholder-text">
+                      Guarda come funziona Nozze Digitali
+                    </span>
+                  </button>
+                )}
               </div>
             </div>
           </Reveal>
