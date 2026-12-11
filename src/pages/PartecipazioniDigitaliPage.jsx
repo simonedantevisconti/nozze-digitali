@@ -122,14 +122,15 @@ const PartecipazioniDigitaliPage = () => {
           <div className="container">
             <Reveal>
               <div className="home-video-heading">
-                <p className="home-section-eyebrow">COME FUNZIONA</p>
+                <p className="home-section-eyebrow">CONFERME E GESTIONE INVITATI</p>
   
-                <h2>Scoprite Nozze Digitali in pochi minuti</h2>
+                <h2>Dalla conferma degli invitati alla vostra area riservata</h2>
   
                 <p>
-                  Scoprite come funziona Nozze Digitali: dalla creazione delle
-                  partecipazioni alla raccolta delle conferme, fino alla gestione
-                  degli invitati attraverso la vostra area riservata.
+                  Scoprite come i vostri invitati possono confermare la presenza
+                  utilizzando il codice personale e come potete consultare le
+                  risposte e monitorare i partecipanti direttamente dalla vostra
+                  area riservata.
                 </p>
               </div>
             </Reveal>
@@ -140,7 +141,7 @@ const PartecipazioniDigitaliPage = () => {
                   {videoLoaded ? (
                     <iframe
                       src="https://www.youtube-nocookie.com/embed/SWaUy-rSfJc?autoplay=1"
-                      title="Scopri Nozze Digitali"
+                      title="Conferma di partecipazione e gestione degli invitati"
                       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                       allowFullScreen
                     ></iframe>
@@ -149,14 +150,14 @@ const PartecipazioniDigitaliPage = () => {
                       type="button"
                       className="home-video-placeholder"
                       onClick={() => setVideoLoaded(true)}
-                      aria-label="Riproduci il video di presentazione di Nozze Digitali"
+                      aria-label="Riproduci il video sulla conferma di partecipazione e la gestione degli invitati"
                     >
                       <span className="home-video-play" aria-hidden="true">
                         ▶
                       </span>
   
                       <span className="home-video-placeholder-text">
-                        Guarda come funziona Nozze Digitali
+                        Guarda come funzionano le conferme
                       </span>
                     </button>
                   )}
