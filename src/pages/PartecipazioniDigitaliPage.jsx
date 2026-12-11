@@ -1,57 +1,16 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import SeoPage from "../components/SeoPage";
 import Reveal from "../components/Reveal";
 
 import "../styles/partecipazioni-digitali.css";
+import "../styles/home.css";
 
 const PartecipazioniDigitaliPage = () => {
-  const [activeExample, setActiveExample] = useState(0);
-  const [fullscreenExample, setFullscreenExample] = useState(null);
+  const [videoLoaded, setVideoLoaded] = useState(false);
 
   const whatsappLink =
     "https://wa.me/393451287102?text=Ciao%2C%20vorrei%20ricevere%20informazioni%20sulle%20partecipazioni%20digitali%20di%20Nozze%20Digitali.";
-
-  const examples = [
-    "/partecipazione-1.png",
-    "/partecipazione-2.png",
-    "/partecipazione-3.png",
-    "/partecipazione-4.png",
-    "/partecipazione-5.png",
-  ];
-
-  const showPreviousExample = () => {
-    setActiveExample((current) =>
-      current === 0 ? examples.length - 1 : current - 1,
-    );
-  };
-
-  const showNextExample = () => {
-    setActiveExample((current) =>
-      current === examples.length - 1 ? 0 : current + 1,
-    );
-  };
-
-  useEffect(() => {
-    if (!fullscreenExample) {
-      return undefined;
-    }
-
-    const handleKeyDown = (event) => {
-      if (event.key === "Escape") {
-        setFullscreenExample(null);
-      }
-    };
-
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    window.addEventListener("keydown", handleKeyDown);
-
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      window.removeEventListener("keydown", handleKeyDown);
-    };
-  }, [fullscreenExample]);
 
   return (
     <>
@@ -159,188 +118,55 @@ const PartecipazioniDigitaliPage = () => {
           </div>
         </section>
 
-        <section className="digital-invitations-personalization">
+        <section className="home-video-section">
           <div className="container">
             <Reveal>
-              <div className="digital-invitations-heading">
-                <p className="digital-invitations-eyebrow">ESEMPI</p>
-                <h2>Ogni partecipazione può avere uno stile diverso</h2>
+              <div className="home-video-heading">
+                <p className="home-section-eyebrow">COME FUNZIONA</p>
+  
+                <h2>Scoprite Nozze Digitali in pochi minuti</h2>
+  
                 <p>
-                  Questi mockup mostrano alcune possibili impostazioni. Il
-                  risultato finale viene costruito sullo stile scelto da voi.
+                  Scoprite come funziona Nozze Digitali: dalla creazione delle
+                  partecipazioni alla raccolta delle conferme, fino alla gestione
+                  degli invitati attraverso la vostra area riservata.
                 </p>
               </div>
             </Reveal>
-
-            <Reveal delay={100}>
-              <div className="digital-invitations-carousel">
-                <button
-                  type="button"
-                  className="digital-invitations-carousel-arrow digital-invitations-carousel-arrow-left"
-                  onClick={showPreviousExample}
-                  aria-label="Partecipazione precedente"
-                >
-                  ‹
-                </button>
-
-                <button
-                  type="button"
-                  className="digital-invitations-carousel-image-button"
-                  onClick={() => setFullscreenExample(examples[activeExample])}
-                  aria-label={`Apri a tutto schermo la partecipazione ${activeExample + 1}`}
-                >
-                  <img
-                    src={examples[activeExample]}
-                    alt={`Esempio di partecipazione digitale ${activeExample + 1}`}
-                    className="digital-invitations-carousel-image"
-                  />
-                </button>
-
-                <button
-                  type="button"
-                  className="digital-invitations-carousel-arrow digital-invitations-carousel-arrow-right"
-                  onClick={showNextExample}
-                  aria-label="Partecipazione successiva"
-                >
-                  ›
-                </button>
-              </div>
-
-              <div className="digital-invitations-carousel-dots">
-                {examples.map((example, index) => (
-                  <button
-                    type="button"
-                    key={example}
-                    className={`digital-invitations-carousel-dot${
-                      index === activeExample
-                        ? " digital-invitations-carousel-dot-active"
-                        : ""
-                    }`}
-                    onClick={() => setActiveExample(index)}
-                    aria-label={`Mostra partecipazione ${index + 1}`}
-                    aria-current={index === activeExample ? "true" : undefined}
-                  />
-                ))}
-              </div>
-
-              <p className="digital-invitations-carousel-hint">
-                Clicca sulla partecipazione per visualizzarla a tutto schermo.
-              </p>
-            </Reveal>
-          </div>
-        </section>
-
-        <section className="digital-invitations-code-section">
-          <div className="container">
-            <Reveal>
-              <div className="digital-invitations-heading digital-invitations-code-heading">
-                <p className="digital-invitations-eyebrow">
-                  INSERIMENTO CODICE
-                </p>
-
-                <h2>Un codice univoco collega ogni invito alla sua risposta</h2>
-
-                <p>
-                  Ogni partecipazione viene associata a un codice personale.
-                  L&apos;invitato lo utilizza sul sito e la risposta viene
-                  registrata automaticamente nell&apos;area riservata agli
-                  sposi.
-                </p>
+  
+            <Reveal delay={150}>
+              <div className="home-video-wrapper">
+                <div className="ratio ratio-16x9">
+                  {videoLoaded ? (
+                    <iframe
+                      src="https://www.youtube-nocookie.com/embed/SWaUy-rSfJc?autoplay=1"
+                      title="Scopri Nozze Digitali"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                    ></iframe>
+                  ) : (
+                    <button
+                      type="button"
+                      className="home-video-placeholder"
+                      onClick={() => setVideoLoaded(true)}
+                      aria-label="Riproduci il video di presentazione di Nozze Digitali"
+                    >
+                      <span className="home-video-play" aria-hidden="true">
+                        ▶
+                      </span>
+  
+                      <span className="home-video-placeholder-text">
+                        Guarda come funziona Nozze Digitali
+                      </span>
+                    </button>
+                  )}
+                </div>
               </div>
             </Reveal>
-
-            <div className="digital-invitations-code-flow">
-              <Reveal>
-                <article className="digital-invitations-code-step">
-                  <div className="digital-invitations-code-step-copy">
-                    <span className="digital-invitations-code-step-number">
-                      01
-                    </span>
-
-                    <p className="digital-invitations-code-step-eyebrow">
-                      PER GLI INVITATI
-                    </p>
-
-                    <h3>Inseriscono il codice ricevuto</h3>
-
-                    <p>
-                      Nella partecipazione ogni invitato trova il proprio codice
-                      univoco e il link al sito web. Basta cliccare sul link che
-                      li porterà direttamente nella sezione dedicata del sito
-                      per accedere alla conferma e comunicare la partecipazione
-                      al matrimonio.
-                    </p>
-                  </div>
-
-                  <div className="digital-invitations-code-step-visual">
-                    <img
-                      src="/inserisci-codice.png"
-                      alt="Schermata in cui l'invitato inserisce il codice personale"
-                    />
-                  </div>
-                </article>
-              </Reveal>
-
-              <Reveal delay={120}>
-                <article className="digital-invitations-code-step digital-invitations-code-step-reverse">
-                  <div className="digital-invitations-code-step-copy">
-                    <span className="digital-invitations-code-step-number">
-                      02
-                    </span>
-
-                    <p className="digital-invitations-code-step-eyebrow">
-                      PER GLI SPOSI
-                    </p>
-
-                    <h3>Tutti gli invitati sotto controllo</h3>
-
-                    <p>
-                      Dalla vostra area riservata potete controllare chi ha
-                      confermato, chi non parteciperà e chi deve ancora
-                      rispondere. Il gestionale vi permette inoltre di conoscere
-                      il numero complessivo dei partecipanti, suddivisi tra
-                      adulti, ragazzi e bambini.
-                    </p>
-                  </div>
-
-                  <div className="digital-invitations-code-step-visual">
-                    <img
-                      src="/admin-sposi.png"
-                      alt="Area admin degli sposi con il monitoraggio delle conferme"
-                    />
-                  </div>
-                </article>
-              </Reveal>
-            </div>
           </div>
         </section>
       </main>
 
-      {fullscreenExample && (
-        <div
-          className="digital-invitations-lightbox"
-          role="dialog"
-          aria-modal="true"
-          aria-label="Anteprima partecipazione"
-          onClick={() => setFullscreenExample(null)}
-        >
-          <button
-            type="button"
-            className="digital-invitations-lightbox-close"
-            onClick={() => setFullscreenExample(null)}
-            aria-label="Chiudi anteprima"
-          >
-            ×
-          </button>
-
-          <img
-            src={fullscreenExample}
-            alt="Partecipazione digitale a tutto schermo"
-            className="digital-invitations-lightbox-image"
-            onClick={(event) => event.stopPropagation()}
-          />
-        </div>
-      )}
     </>
   );
 };
