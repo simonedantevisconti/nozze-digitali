@@ -48,15 +48,12 @@ const HomePage = () => {
               <div className="home-hero-content">
                 <p className="home-eyebrow">NOZZE DIGITALI</p>
 
-                <h1>
-                  Il vostro matrimonio, tutti gli invitati sotto controllo.
-                </h1>
+                <h1>Il vostro matrimonio, in un unico sito.</h1>
 
                 <p className="home-hero-text">
-                  Un sito web personalizzato per il vostro matrimonio, completo
-                  di partecipazioni digitali e un'area riservata per gestire le
-                  conferme, monitorare gli invitati e organizzare il vostro
-                  grande giorno.
+                  Un sito web personalizzato per il vostro matrimonio, dove
+                  potrete gestire partecipazioni, informazioni, aggiornamenti,
+                  foto, allergie e sistemazione tavoli.
                 </p>
 
                 <div className="home-hero-actions">
@@ -171,7 +168,9 @@ const HomePage = () => {
                     onClick={() => setVideoLoaded(true)}
                     aria-label="Riproduci il video di presentazione di Nozze Digitali"
                   >
-                    <span className="home-video-play" aria-hidden="true">▶</span>
+                    <span className="home-video-play" aria-hidden="true">
+                      ▶
+                    </span>
                     <span className="home-video-placeholder-text">
                       Guarda come funziona Nozze Digitali
                     </span>
