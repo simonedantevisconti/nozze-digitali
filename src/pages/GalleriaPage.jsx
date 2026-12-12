@@ -5,8 +5,8 @@ import "../styles/galleria.css";
 const partecipazioni = [
   {
     id: 1,
-    title: "Primavera",
-    category: "Floreale moderno",
+    title: "Rococò",
+    category: "Classico",
     image: "/partecipazione-1.png",
   },
   {
